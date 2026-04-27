@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+pdfs/
+mem/conversations/
+mem/output/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
